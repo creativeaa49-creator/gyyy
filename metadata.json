@@ -1,0 +1,8 @@
+{
+  "name": "SenyoStudio - Premium Roblox Map Commissions",
+  "description": "A high-end platform for ordering custom Roblox maps, featuring AI-powered project estimation and a sleek developer aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
